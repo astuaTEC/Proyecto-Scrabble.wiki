@@ -1,0 +1,3 @@
+**Singleton**
+**Validación de palabras**
+****
