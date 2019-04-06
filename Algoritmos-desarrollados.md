@@ -29,3 +29,10 @@ Este algoritmo lo que hace es repartir las cartas dependiendo de la cantidad de 
 Lo que hace es validar mediante las keys que están en el JSON, y llamar la función correspondiente dependiendo de la key que sea
 
 ***
+## fichasToJson (Converter):
+lo que hace es serializar una lista de fichas y pasarlas a formato JSON
+
+***
+
+## JsonToFicha (Converter):
+Este algoritmo lo que hace es pasar del formato JSON a una lista de fichas, en otras palabras se crean fichas a partir del json que le llega
