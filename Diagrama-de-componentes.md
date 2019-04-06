@@ -1,0 +1,1 @@
+![componentes](https://github.com/astuaTEC/Proyecto-Scrabble/blob/master/Diagrama%20de%20componentes.png)
