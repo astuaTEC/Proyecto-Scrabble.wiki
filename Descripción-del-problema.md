@@ -24,8 +24,6 @@ archivo con todas las posibles palabras) para validar que las palabras propuesta
 jugadores sean correctas.
 Se les solicita implementar el juego este juego en C++, en una arquitectura cliente-servidor. A
 continuación los detalles.
-
-----------------------------------------------------------------------------------------------------------------
 El cliente es una aplicación de escritorio. Muestra una ventana inicial
 en la que el jugador puede crear un nuevo juego en el servidor
 (especificando cuántas personas pueden jugar) o unirse a un juego
@@ -54,4 +52,4 @@ Cada jugada válida de un jugador, actualiza la cuadrícula en el
 server, el cual envía la nueva palabra al resto de jugadores para que
 la muestren en pantalla.
 El jugador que se quede sin letras, gana.
--------------------------------------------------------------------------------------------------------------
+
